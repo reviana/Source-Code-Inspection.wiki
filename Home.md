@@ -14,8 +14,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
- 
-
+ ![](http://i.imgur.com/AAB8fyX.png)
 
 1.3	Especificação dos Casos de Uso
 
@@ -154,4 +153,3 @@ Dados 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (po
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
 Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park.
-![](http://imgur.com/AAB8fyX)
