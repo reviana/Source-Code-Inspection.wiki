@@ -104,23 +104,23 @@ Ações do Ator	Ações do Sistema
 
 2.1	Diagrama de Classes Principal
 
- 
+ ![](http://i.imgur.com/Hgo4uDK.png)
 
 
 2.2	Diagrama de Classes de interação
-
+![](http://i.imgur.com/QDCtlXV.png)
  
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- 
+ ![](http://i.imgur.com/X1MgDZS.png)
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- 
+ ![](http://i.imgur.com/lR0Be06.png)
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+ ![](http://i.imgur.com/tJyvYly.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
