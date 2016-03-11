@@ -97,7 +97,7 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
- 
+ ![](http://i.imgur.com/tl4VahQ.png)
 
 
 2	Projeto Orientado a Objetos
